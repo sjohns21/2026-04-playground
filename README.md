@@ -118,3 +118,7 @@ Notes:
 - Production uses Gunicorn with `server:app`.
 - Health check endpoint is `GET /healthz`.
 - Keep `ENABLE_LOCAL_INFERENCE=false` in cloud deploys because Ollama is local-only.
+
+---
+
+Built by [Steve Johnson](https://steve-johnson.dev) — technical partner for AI-native products.
